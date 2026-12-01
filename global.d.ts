@@ -12,5 +12,14 @@ declare global {
      *
      */
     replaceAt(index: number, text: string): string
+
+    /**
+     * Randomly reorder the characters within the string.
+     *
+     * @example
+     * "Hello, world!".shuffle() // "rllwde,H o!ll"
+     *
+     */
+    shuffle(): string
   }
 }
